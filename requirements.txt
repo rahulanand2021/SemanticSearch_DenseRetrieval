@@ -1,0 +1,11 @@
+weaviate-client
+cohere
+umap-learn
+altair
+datasets
+numpy
+pandas
+python-dotenv
+matplotlib
+numpy
+faiss-cpu
